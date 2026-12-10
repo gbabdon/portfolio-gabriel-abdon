@@ -4,7 +4,7 @@ Estudante do 1º período de Engenharia de Software com interesse em programaç�
 
 ![Página inicial do portfólio de Gabriel Abdon, com tema escuro e painel interativo de tinta](docs/capa.jpg)
 
-**[Abrir o portfólio publicado](https://portfolio-gabriel-abdon.vercel.app/)** · [Perfil no GitHub](https://github.com/gbabdon) · [LinkedIn](https://www.linkedin.com/in/gabriel-abdon-558988426/) · [Roteiro de apresentação](docs/roteiro-apresentacao.md)
+**[Abrir o portfólio publicado](https://portfolio-gabriel-abdon.vercel.app/)** · [Perfil no GitHub](https://github.com/gbabdon) · [LinkedIn](https://www.linkedin.com/in/gabriel-abdon-558988426/)
 
 ## Projetos
 
