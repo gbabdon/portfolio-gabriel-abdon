@@ -1,18 +1,41 @@
 # Gabriel Abdon · Portfólio em React
 
-Portfólio acadêmico de Gabriel Abdon, estudante do 1º período de Engenharia de Software. O site reúne projetos de pesquisa e jogos em elaboração e apresenta seu interesse por programação, game design e arte.
+Estudante do 1º período de Engenharia de Software com interesse em programação de jogos, game design e arte. Este portfólio reúne uma game jam, um projeto de pesquisa e um jogo em concepção.
 
-## O que explorar
+![Página inicial do portfólio de Gabriel Abdon, com tema escuro e painel interativo de tinta](docs/capa.jpg)
 
-- **Início** apresenta Gabriel, destaca Gota de Tinta e traz um estudo interativo em React. É possível adicionar marcas de tinta com o ponteiro ou com o botão **Pingar tinta** e limpar o painel a qualquer momento.
-- **Projetos** reúne **Gota de Tinta**, **PIBIT Cérebro–Máquina** e **Amidst Memories**. O filtro por fase fica na URL. Cada projeto tem uma rota própria e Gota de Tinta inclui a gravação original da demonstração.
-- **Sobre mim** apresenta o retrato, o percurso acadêmico e as ferramentas, com links para GitHub e LinkedIn. A página consulta os quatro repositórios públicos mais atualizados no perfil de Gabriel.
+[Perfil no GitHub](https://github.com/gbabdon) · [LinkedIn](https://www.linkedin.com/in/gabriel-abdon-558988426/) · [Roteiro de apresentação](docs/roteiro-apresentacao.md)
 
-## Capturas
+## Projetos
 
-![Página inicial em um navegador desktop](docs/desktop.jpg)
+| Projeto | Fase | O que o portfólio mostra |
+| --- | --- | --- |
+| **Gota de Tinta** | Em desenvolvimento | Gravação da game jam com uma personagem que atravessa uma paisagem desenhada. |
+| **PIBIT Cérebro–Máquina** | Em fase inicial | Projeto acadêmico sobre comunicação entre o cérebro e sistemas computacionais. |
+| **Amidst Memories** | Em fase inicial | Projeto de jogo em concepção. |
+
+## O que experimentar no site
+
+- **Painel de tinta** — clique na grade ou use o botão **Pingar tinta**. As marcas são desenhadas a partir do estado do componente.
+- **Projetos** — filtre por fase. A seleção fica na URL, e Gota de Tinta conta com um vídeo com controles de reprodução.
+- **Sobre mim** — veja o perfil do Gabriel e os repositórios recentes carregados da API pública do GitHub. Use o botão no cabeçalho para alternar entre os temas claro e escuro.
+
+## Capturas de desktop e celular
+
+<details>
+<summary>Ver a página completa no desktop</summary>
+
+![Página inicial completa no desktop](docs/desktop.jpg)
+
+</details>
+
+<details>
+<summary>Ver a página completa no celular</summary>
 
 <img src="docs/mobile.jpg" width="290" alt="Página inicial na versão para celular">
+
+</details>
+
 
 ## Como rodar localmente
 
