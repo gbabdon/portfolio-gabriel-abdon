@@ -4,7 +4,7 @@ Estudante do 1º período de Engenharia de Software com interesse em programaç�
 
 ![Página inicial do portfólio de Gabriel Abdon, com tema escuro e painel interativo de tinta](docs/capa.jpg)
 
-[Perfil no GitHub](https://github.com/gbabdon) · [LinkedIn](https://www.linkedin.com/in/gabriel-abdon-558988426/) · [Roteiro de apresentação](docs/roteiro-apresentacao.md)
+**[Abrir o portfólio publicado](https://portfolio-gabriel-abdon.vercel.app/)** · [Perfil no GitHub](https://github.com/gbabdon) · [LinkedIn](https://www.linkedin.com/in/gabriel-abdon-558988426/) · [Roteiro de apresentação](docs/roteiro-apresentacao.md)
 
 ## Projetos
 
@@ -74,7 +74,7 @@ A página Sobre mim usa o [endpoint público de repositórios do GitHub](https:/
 
 ## Publicação
 
-O endereço público será adicionado aqui após o deploy. O projeto está configurado para Vercel com o preset **Vite**. O `vercel.json` entrega `index.html` quando uma página, como `/sobre` ou `/projetos/gota-de-tinta`, é aberta diretamente. O React Router usa a URL para renderizar a rota correta. [Guia de Vite na Vercel](https://vercel.com/docs/frameworks/frontend/vite)
+[Visitar o portfólio na Vercel](https://portfolio-gabriel-abdon.vercel.app/). O projeto está configurado para Vercel com o preset **Vite**. O `vercel.json` entrega `index.html` quando uma página, como `/sobre` ou `/projetos/gota-de-tinta`, é aberta diretamente. O React Router usa a URL para renderizar a rota correta. [Guia de Vite na Vercel](https://vercel.com/docs/frameworks/frontend/vite)
 
 ## Reflexão do Entregável 7
 
